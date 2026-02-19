@@ -1,0 +1,11 @@
+C:\Users\Walter Aviles\Documents\PruebaTecnica\InventoryManagementSystem\src\Core\InventoryManagement.Domain\bin\Debug\net8.0\InventoryManagement.Domain.deps.json
+C:\Users\Walter Aviles\Documents\PruebaTecnica\InventoryManagementSystem\src\Core\InventoryManagement.Domain\bin\Debug\net8.0\InventoryManagement.Domain.dll
+C:\Users\Walter Aviles\Documents\PruebaTecnica\InventoryManagementSystem\src\Core\InventoryManagement.Domain\bin\Debug\net8.0\InventoryManagement.Domain.pdb
+C:\Users\Walter Aviles\Documents\PruebaTecnica\InventoryManagementSystem\src\Core\InventoryManagement.Domain\obj\Debug\net8.0\InventoryManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Walter Aviles\Documents\PruebaTecnica\InventoryManagementSystem\src\Core\InventoryManagement.Domain\obj\Debug\net8.0\InventoryManagement.Domain.AssemblyInfoInputs.cache
+C:\Users\Walter Aviles\Documents\PruebaTecnica\InventoryManagementSystem\src\Core\InventoryManagement.Domain\obj\Debug\net8.0\InventoryManagement.Domain.AssemblyInfo.cs
+C:\Users\Walter Aviles\Documents\PruebaTecnica\InventoryManagementSystem\src\Core\InventoryManagement.Domain\obj\Debug\net8.0\InventoryManagement.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Walter Aviles\Documents\PruebaTecnica\InventoryManagementSystem\src\Core\InventoryManagement.Domain\obj\Debug\net8.0\InventoryManagement.Domain.dll
+C:\Users\Walter Aviles\Documents\PruebaTecnica\InventoryManagementSystem\src\Core\InventoryManagement.Domain\obj\Debug\net8.0\refint\InventoryManagement.Domain.dll
+C:\Users\Walter Aviles\Documents\PruebaTecnica\InventoryManagementSystem\src\Core\InventoryManagement.Domain\obj\Debug\net8.0\InventoryManagement.Domain.pdb
+C:\Users\Walter Aviles\Documents\PruebaTecnica\InventoryManagementSystem\src\Core\InventoryManagement.Domain\obj\Debug\net8.0\ref\InventoryManagement.Domain.dll

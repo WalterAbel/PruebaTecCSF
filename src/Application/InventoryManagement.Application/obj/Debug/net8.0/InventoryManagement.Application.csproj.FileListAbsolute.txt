@@ -1,0 +1,15 @@
+C:\Users\Walter Aviles\Documents\PruebaTecnica\InventoryManagementSystem\src\Application\InventoryManagement.Application\obj\Debug\net8.0\InventoryManagement.Application.csproj.AssemblyReference.cache
+C:\Users\Walter Aviles\Documents\PruebaTecnica\InventoryManagementSystem\src\Application\InventoryManagement.Application\obj\Debug\net8.0\InventoryManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Walter Aviles\Documents\PruebaTecnica\InventoryManagementSystem\src\Application\InventoryManagement.Application\obj\Debug\net8.0\InventoryManagement.Application.AssemblyInfoInputs.cache
+C:\Users\Walter Aviles\Documents\PruebaTecnica\InventoryManagementSystem\src\Application\InventoryManagement.Application\obj\Debug\net8.0\InventoryManagement.Application.AssemblyInfo.cs
+C:\Users\Walter Aviles\Documents\PruebaTecnica\InventoryManagementSystem\src\Application\InventoryManagement.Application\obj\Debug\net8.0\InventoryManagement.Application.csproj.CoreCompileInputs.cache
+C:\Users\Walter Aviles\Documents\PruebaTecnica\InventoryManagementSystem\src\Application\InventoryManagement.Application\bin\Debug\net8.0\InventoryManagement.Application.deps.json
+C:\Users\Walter Aviles\Documents\PruebaTecnica\InventoryManagementSystem\src\Application\InventoryManagement.Application\bin\Debug\net8.0\InventoryManagement.Application.dll
+C:\Users\Walter Aviles\Documents\PruebaTecnica\InventoryManagementSystem\src\Application\InventoryManagement.Application\bin\Debug\net8.0\InventoryManagement.Application.pdb
+C:\Users\Walter Aviles\Documents\PruebaTecnica\InventoryManagementSystem\src\Application\InventoryManagement.Application\bin\Debug\net8.0\InventoryManagement.Domain.dll
+C:\Users\Walter Aviles\Documents\PruebaTecnica\InventoryManagementSystem\src\Application\InventoryManagement.Application\bin\Debug\net8.0\InventoryManagement.Domain.pdb
+C:\Users\Walter Aviles\Documents\PruebaTecnica\InventoryManagementSystem\src\Application\InventoryManagement.Application\obj\Debug\net8.0\Inventor.0D5EB3FB.Up2Date
+C:\Users\Walter Aviles\Documents\PruebaTecnica\InventoryManagementSystem\src\Application\InventoryManagement.Application\obj\Debug\net8.0\InventoryManagement.Application.dll
+C:\Users\Walter Aviles\Documents\PruebaTecnica\InventoryManagementSystem\src\Application\InventoryManagement.Application\obj\Debug\net8.0\refint\InventoryManagement.Application.dll
+C:\Users\Walter Aviles\Documents\PruebaTecnica\InventoryManagementSystem\src\Application\InventoryManagement.Application\obj\Debug\net8.0\InventoryManagement.Application.pdb
+C:\Users\Walter Aviles\Documents\PruebaTecnica\InventoryManagementSystem\src\Application\InventoryManagement.Application\obj\Debug\net8.0\ref\InventoryManagement.Application.dll
